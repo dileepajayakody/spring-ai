@@ -281,7 +281,7 @@
 
 		<!-- Document processing -->
 		<commonmark.version>0.22.0</commonmark.version>
-		<jsoup.version>1.22.2</jsoup.version>
+		<jsoup.version>1.23.2</jsoup.version>
 		<pdfbox.version>3.0.8</pdfbox.version>
 
 		<!-- Utilities -->
